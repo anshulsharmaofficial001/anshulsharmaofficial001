@@ -1,7 +1,7 @@
 # Hi, I'm Anshul Sharma 👋
 
 **Penetration Tester | VAPT Analyst | SOC Analyst | Cyber Security Researcher**  
-📍 Jaipur, Rajasthan, India · 🌐 [Portfolio](https://anshulsharmaofficial001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · ✉️ `anshulsharmaofficial001@gmail.com`
+📍 Jaipur, Rajasthan, India · 🌐 [Portfolio](https://anshulsharmaofficial001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · ✉️ `anshulsharmaofficial001@gmail.com`
 
 ---
 
@@ -29,3 +29,8 @@
 - **Offensive / VAPT:** Kali Linux, Nmap, Burp Suite, Metasploit, Nessus, Gobuster, sqlmap, OWASP Top 10
 - **Defensive / SIEM:** Splunk Enterprise, Sigma Rules, MITRE ATT&CK, Sysmon, Incident Response, Mini-SOAR
 - **DevSecOps & Code:** Python, Bash, Docker, GitHub Actions, Semgrep, Trivy, Checkov
+
+---
+
+### 📅 Practice & Daily Labs Log
+- **2026-12-16:** TryHackMe profile organized ([anshulsharma5486](https://tryhackme.com/p/anshulsharma5486) — Level 5 `0x5 Visionary`, Top 25%, 20 rooms, 4 badges) & Master Resume/Portfolio synced to 3 flagship Red/Purple/Blue Team projects.
