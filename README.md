@@ -1,7 +1,7 @@
 # Hi, I'm Anshul Sharma 👋
 
 **Penetration Tester | VAPT Analyst | SOC Analyst | Cyber Security Researcher**  
-📍 Jaipur, Rajasthan, India · 🌐 [Portfolio](https://anshulsharmaofficial001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · ✉️ `anshulsharmaofficial001@gmail.com`
+📍 Jaipur, Rajasthan, India · 🌐 [Portfolio](https://anshulsharmaofficial001.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · 📸 [Instagram](https://www.instagram.com/itz_anshpandit_/) · ✉️ `anshulsharmaofficial001@gmail.com`
 
 ---
 
