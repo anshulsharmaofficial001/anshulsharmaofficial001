@@ -1,6 +1,6 @@
 # Hi, I'm Anshul Sharma 👋
 
-**Ethical Hacker | Penetration Tester | VAPT Analyst | SOC Analyst**  
+**Ethical Hacker · Penetration Tester · SOC Analyst**  
 📍 Jaipur, Rajasthan, India · 🌐 [Official Portfolio](https://anshulsharmaofficial001.github.io) · 👤 [About Anshul Sharma](https://anshulsharmaofficial001.github.io/about-anshul-sharma.html) · 📝 [Security Articles](https://anshulsharmaofficial001.github.io/articles.html) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · ✉️ `anshulsharmaofficial001@gmail.com`
 
 ---
