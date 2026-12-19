@@ -34,7 +34,8 @@
 
 ---
 
-### 📅 Practice & Daily Labs Log
-- **2026-12-18:** Daily TryHackMe lab practice + cybersecurity job/internship outreach.
-- **2026-12-17:** Daily cybersecurity job & internship outreach + VAPT/SOC resume & SEO sync.
-- **2026-12-16:** TryHackMe profile organized ([anshulsharma5486](https://tryhackme.com/p/anshulsharma5486) — Level 5 `0x5 Visionary`, Top 25%, 20 rooms, 4 badges) & Master Resume/Portfolio synced to 3 flagship Red/Purple/Blue Team projects.
+### 🔬 Hands-on Security Focus
+- Building and documenting practical **Red Team, Purple Team, and Blue Team** security labs.
+- Practicing **VAPT, web application security, SIEM detection engineering, and incident response** through hands-on projects.
+- Applying **MITRE ATT&CK, Sigma, Splunk, Python automation, and DevSecOps security controls** to realistic lab environments.
+- Exploring cybersecurity challenges and rooms on [TryHackMe](https://tryhackme.com/p/anshulsharma5486).
